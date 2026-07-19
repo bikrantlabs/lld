@@ -1,0 +1,68 @@
+# =========================================================================
+# Java Core
+# =========================================================================
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+replay_pid*
+
+# =========================================================================
+# Package Files (Optional: uncomment if you do not want to commit dependencies)
+# =========================================================================
+# *.jar
+# *.war
+# *.nar
+# *.ear
+# *.zip
+# *.tar.gz
+
+# =========================================================================
+# Build Tools
+# =========================================================================
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+/out/
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# =========================================================================
+# IDEs and Editors
+# =========================================================================
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.metadata/
+.bin/
+.tmp/
+.classpath
+.project
+.settings/
+*.launch
+
+# Visual Studio Code
+.vscode/
+
+# =========================================================================
+# Operating System Files
+# =========================================================================
+.DS_Store
+Thumbs.db
